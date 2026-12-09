@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "updatedAt": "2026-10-16T02:57:10.452Z",
+  "tasks": [],
+  "history": {},
+  "settings": {
+    "notifyTelegram": false,
+    "onlyOnFailure": false,
+    "kanbanBaseUrl": "http://127.0.0.1:3000",
+    "maxConcurrent": 2,
+    "heartbeatIntervalSec": 0,
+    "llmActionsEnabled": false,
+    "channelTemplates": {},
+    "deliveryTimeoutMs": 15000,
+    "ntfyUrl": "https://ntfy.sh",
+    "barkServerUrl": "https://api.day.app",
+    "pushplusUrl": "https://www.pushplus.plus/send",
+    "giteaLabels": [],
+    "giteaLabelIds": {},
+    "prReviewerEnabled": false,
+    "enableDynamicCredentials": false,
+    "globalDailyCostLimitUsd": 0,
+    "providerHourlyRunLimits": {},
+    "modelHourlyRunLimits": {},
+    "botToken": ""
+  },
+  "chainCheckpoints": {},
+  "artifacts": {}
+}

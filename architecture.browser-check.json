@@ -1,0 +1,68 @@
+{
+  "schemaVersion": 1,
+  "ok": false,
+  "command": "browser-check",
+  "evidenceKind": "automated-browser",
+  "status": "fail",
+  "visualReview": "not-requested",
+  "provenance": "current",
+  "deliveryReceiptId": "43a10291-a8e4-4e31-aedb-2d4c344ea126",
+  "artifact": {
+    "path": "C:\\Users\\nomvu\\OneDrive\\Desktop\\RooWorkflows\\dsh-plugins\\dsh-custom-agents\\architecture.html",
+    "sha256": "d8e109622a588c7d60372820fd46353129631bc9525d7eae2823268d5fd15cab",
+    "bytes": 836306
+  },
+  "state": {
+    "detail": "read",
+    "motion": "still"
+  },
+  "chrome": {
+    "status": "available",
+    "executable": "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe"
+  },
+  "diagnostics": [
+    {
+      "code": "viewer/temp-cleanup-incomplete",
+      "severity": "error",
+      "message": "Browser cleanup could not safely finish; inspect the reported retained path.",
+      "subject": {
+        "artifact": "C:\\Users\\nomvu\\OneDrive\\Desktop\\RooWorkflows\\dsh-plugins\\dsh-custom-agents\\architecture.html"
+      },
+      "evidence": {
+        "reason": "Temporary directory cleanup failed; retained path \"C:\\Users\\nomvu\\AppData\\Local\\Temp\\archify-visual-check-profile-q0QcUu\": EPERM, Permission denied: \\\\?\\C:\\Users\\nomvu\\AppData\\Local\\Temp\\archify-visual-check-profile-q0QcUu '\\\\?\\C:\\Users\\nomvu\\AppData\\Local\\Temp\\archify-visual-check-profile-q0QcUu'",
+        "retainedDirectory": "C:\\Users\\nomvu\\AppData\\Local\\Temp\\archify-visual-check-profile-q0QcUu"
+      },
+      "supportedFixes": [
+        "resolve the reported process or filesystem failure; verify directory ownership before manual cleanup"
+      ]
+    }
+  ],
+  "containment": {
+    "status": "fail",
+    "policy": "fit-or-reader-declared-readable-vertical-scroll",
+    "viewports": []
+  },
+  "themeStates": {
+    "status": "fail",
+    "viewports": []
+  },
+  "readability": {
+    "status": "fail",
+    "minimumProjectedNodeTextPx": 6,
+    "viewports": []
+  },
+  "viewerChrome": {
+    "status": "fail",
+    "viewports": []
+  },
+  "captures": {
+    "status": "not-requested",
+    "screenshots": [],
+    "contactSheet": null
+  },
+  "sidecars": {
+    "receipt": "architecture.browser-check.json",
+    "files": []
+  },
+  "error": "Temporary directory cleanup failed; retained path \"C:\\Users\\nomvu\\AppData\\Local\\Temp\\archify-visual-check-profile-q0QcUu\": EPERM, Permission denied: \\\\?\\C:\\Users\\nomvu\\AppData\\Local\\Temp\\archify-visual-check-profile-q0QcUu '\\\\?\\C:\\Users\\nomvu\\AppData\\Local\\Temp\\archify-visual-check-profile-q0QcUu'"
+}

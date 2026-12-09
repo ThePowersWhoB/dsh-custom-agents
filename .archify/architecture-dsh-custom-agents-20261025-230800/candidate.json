@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "diagram_type": "architecture",
+  "meta": {
+    "title": "dsh-custom-agents Architecture & Protocol Topology",
+    "output": "dsh-custom-agents-architecture.html",
+    "quality_profile": "showcase"
+  },
+  "components": [
+    { "id": "user", "type": "external", "label": "Developer / User", "sublabel": "Browser Web UI", "pos": [40, 260], "size": [130, 60] },
+    { "id": "client_ui", "type": "frontend", "label": "React UI Layer", "sublabel": "Segmented Tabs + 0ms Autocomplete", "pos": [230, 260], "size": [170, 60], "tag": "Auto-Flip & In-Memory" },
+    { "id": "client_remote", "type": "backend", "label": "Client Remote Face", "sublabel": "Typert Client Proxy", "pos": [460, 260], "size": [150, 60], "tag": "$mount(TYPERT_REMOTE)" },
+    { "id": "gateway", "type": "cloud", "label": "Typert Gateway Mux", "sublabel": "WebSocket /api/remote.mux", "pos": [670, 260], "size": [160, 60] },
+    { "id": "host_remote", "type": "backend", "label": "AgentRosterRemote", "sublabel": "TypertRemoteService", "pos": [890, 260], "size": [160, 60], "tag": "RPC Fallback" },
+    { "id": "host_store", "type": "backend", "label": "RosterStore Core", "sublabel": "agentRosterStore", "pos": [1110, 260], "size": [160, 60], "tag": "Cordis Provide" },
+    { "id": "subagent_guard", "type": "security", "label": "Recursion Shield", "sublabel": "requireParent Guard", "pos": [1110, 120], "size": [160, 60], "tag": "Deny Delegation" },
+    { "id": "preset_engine", "type": "backend", "label": "Preset Generator", "sublabel": "Disk + Live Cordis", "pos": [1110, 400], "size": [160, 60] },
+    { "id": "agent_presets_reg", "type": "cloud", "label": "DSH Presets Registry", "sublabel": "ctx.agentPresets.register", "pos": [1110, 520], "size": [160, 60], "tag": "Mode Selector" },
+    { "id": "disk_settings", "type": "database", "label": "Roster Settings", "sublabel": "~/.dsh/dsh-custom-agents-settings.json", "pos": [1330, 260], "size": [170, 60], "tag": "JSON Storage" },
+    { "id": "workspace_fs", "type": "database", "label": "Workspace Files", "sublabel": ".dsh/agents + teamwork/commands", "pos": [1330, 400], "size": [170, 60], "tag": "Multi-Dir Scanner" }
+  ],
+  "boundaries": [
+    { "kind": "region", "label": "Client Environment (Browser / DSH Web)", "wraps": ["client_ui", "client_remote"] },
+    { "kind": "region", "label": "Host Plugin Core (Cordis Service)", "wraps": ["host_remote", "host_store", "subagent_guard", "preset_engine", "agent_presets_reg"] },
+    { "kind": "security-group", "label": "Persistent Storage Boundary", "wraps": ["disk_settings", "workspace_fs"] }
+  ],
+  "connections": [
+    { "id": "user-interacts", "from": "user", "to": "client_ui", "label": "@ / Settings", "variant": "emphasis" },
+    { "id": "ui-to-remote", "from": "client_ui", "to": "client_remote", "label": "call(method)" },
+    { "id": "ws-mux", "from": "client_remote", "to": "gateway", "label": "RPC Stream", "variant": "emphasis" },
+    { "id": "gateway-to-host", "from": "gateway", "to": "host_remote", "label": "dispatchRpc" },
+    { "id": "host-to-store", "from": "host_remote", "to": "host_store", "label": "store() invocation" },
+    { "id": "store-to-guard", "from": "host_store", "to": "subagent_guard", "label": "verify parent", "variant": "security" },
+    { "id": "store-to-disk", "from": "host_store", "to": "disk_settings", "label": "persistSettings", "variant": "emphasis" },
+    { "id": "store-to-presets", "from": "host_store", "to": "preset_engine", "label": "syncPresets" },
+    { "id": "presets-to-reg", "from": "preset_engine", "to": "agent_presets_reg", "label": "live register/overwrite", "variant": "emphasis" },
+    { "id": "presets-to-fs", "from": "preset_engine", "to": "workspace_fs", "label": "write preset.yml" },
+    { "id": "store-reads-fs", "from": "host_store", "to": "workspace_fs", "label": "refreshRoster (multi-dir)" }
+  ],
+  "cards": [
+    { "dot": "cyan", "title": "Client Tier", "items": ["Segmented tabs [Agents] and [Commands] with instant 1-click insertion", "In-memory @ and / autocomplete (0ms keystroke latency, zero RPC storm)", "Viewport-clamped popup (.arp-panel) with auto-downward flip", "Non-clipped tooltips rendered via React portals"] },
+    { "dot": "emerald", "title": "Typert RPC Bridge", "items": ["WebSocket multiplexed transport over /api/remote.mux", "Strict invocation descriptors with version 1 prototype markers", "Resilient recovery against host-client version drift"] },
+    { "dot": "rose", "title": "Host Execution & Storage", "items": ["Chunked batch disk traversals (size 32) + in-flight deduplication lock", "Safe Cordis dynamic injection (ctx.reflect?.get + ctx.inject)", "Live registration into ctx.agentPresets (DSH Mode Selector)", "Multi-directory command scanner (.dsh/commands & teamwork/commands)", "Subagent recursion lock blocking secondary child delegation"] }
+  ]
+}

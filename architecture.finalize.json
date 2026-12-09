@@ -1,0 +1,435 @@
+{
+  "schemaVersion": 1,
+  "ok": false,
+  "command": "finalize",
+  "status": "fail",
+  "type": "architecture",
+  "quality": "showcase",
+  "startedAt": "2026-10-26T23:37:43.727Z",
+  "specification": {
+    "path": "C:\\Users\\nomvu\\OneDrive\\Desktop\\RooWorkflows\\dsh-plugins\\dsh-custom-agents\\.archify\\architecture-dsh-custom-agents-20261025-230800\\candidate.json",
+    "sha256": "e7a37a6f6e156da09325dbf763ed6742db2be5a9a828406e17a5b34493e58e9d",
+    "bytes": 4863
+  },
+  "artifact": {
+    "path": "C:\\Users\\nomvu\\OneDrive\\Desktop\\RooWorkflows\\dsh-plugins\\dsh-custom-agents\\architecture.html",
+    "sha256": "d8e109622a588c7d60372820fd46353129631bc9525d7eae2823268d5fd15cab",
+    "bytes": 836306
+  },
+  "stages": {
+    "validate": {
+      "status": "pass",
+      "exitCode": 0,
+      "durationMs": null,
+      "execution": "embedded-in-deliver",
+      "command": [
+        "C:\\Program Files\\nodejs\\node.exe",
+        "C:\\Users\\nomvu\\.gemini\\antigravity\\skills\\archify\\bin\\archify.mjs",
+        "deliver",
+        "architecture",
+        "C:\\Users\\nomvu\\OneDrive\\Desktop\\RooWorkflows\\dsh-plugins\\dsh-custom-agents\\.archify\\architecture-dsh-custom-agents-20261025-230800\\candidate.json",
+        "C:\\Users\\nomvu\\OneDrive\\Desktop\\RooWorkflows\\dsh-plugins\\dsh-custom-agents\\architecture.html",
+        "--quality",
+        "showcase",
+        "--json"
+      ],
+      "receipt": {
+        "schemaVersion": 1,
+        "ok": true,
+        "command": "validate",
+        "specification": {
+          "sha256": "e7a37a6f6e156da09325dbf763ed6742db2be5a9a828406e17a5b34493e58e9d",
+          "bytes": 4863
+        },
+        "validation": {
+          "checksPassed": 9,
+          "checkCount": 9,
+          "compositionProfile": "showcase",
+          "compositionStatus": "pass",
+          "errors": 0,
+          "warnings": 0
+        }
+      }
+    },
+    "deliver": {
+      "status": "pass",
+      "exitCode": 0,
+      "durationMs": 7457,
+      "command": [
+        "C:\\Program Files\\nodejs\\node.exe",
+        "C:\\Users\\nomvu\\.gemini\\antigravity\\skills\\archify\\bin\\archify.mjs",
+        "deliver",
+        "architecture",
+        "C:\\Users\\nomvu\\OneDrive\\Desktop\\RooWorkflows\\dsh-plugins\\dsh-custom-agents\\.archify\\architecture-dsh-custom-agents-20261025-230800\\candidate.json",
+        "C:\\Users\\nomvu\\OneDrive\\Desktop\\RooWorkflows\\dsh-plugins\\dsh-custom-agents\\architecture.html",
+        "--quality",
+        "showcase",
+        "--json"
+      ],
+      "receipt": {
+        "schemaVersion": 1,
+        "receiptId": "43a10291-a8e4-4e31-aedb-2d4c344ea126",
+        "ok": true,
+        "command": "deliver",
+        "type": "architecture",
+        "input": "C:\\Users\\nomvu\\OneDrive\\Desktop\\RooWorkflows\\dsh-plugins\\dsh-custom-agents\\.archify\\architecture-dsh-custom-agents-20261025-230800\\candidate.json",
+        "output": "C:\\Users\\nomvu\\OneDrive\\Desktop\\RooWorkflows\\dsh-plugins\\dsh-custom-agents\\architecture.html",
+        "specification": {
+          "sha256": "e7a37a6f6e156da09325dbf763ed6742db2be5a9a828406e17a5b34493e58e9d",
+          "bytes": 4863
+        },
+        "artifact": {
+          "sha256": "d8e109622a588c7d60372820fd46353129631bc9525d7eae2823268d5fd15cab",
+          "bytes": 836306
+        },
+        "validation": {
+          "checksPassed": 9,
+          "checkCount": 9,
+          "compositionProfile": "showcase",
+          "compositionStatus": "pass",
+          "errors": 0,
+          "warnings": 0
+        },
+        "update": {
+          "status": "unavailable",
+          "installedVersion": null,
+          "availableVersion": null,
+          "releaseNotes": null,
+          "checkedAt": null,
+          "source": null,
+          "noticeRequired": false,
+          "noticeText": null,
+          "reason": "disabled"
+        }
+      }
+    },
+    "check": {
+      "status": "pass",
+      "exitCode": 0,
+      "durationMs": 7327,
+      "command": [
+        "C:\\Program Files\\nodejs\\node.exe",
+        "C:\\Users\\nomvu\\.gemini\\antigravity\\skills\\archify\\bin\\archify.mjs",
+        "check",
+        "C:\\Users\\nomvu\\OneDrive\\Desktop\\RooWorkflows\\dsh-plugins\\dsh-custom-agents\\architecture.html",
+        "--require-provenance"
+      ],
+      "receipt": {
+        "ok": true,
+        "file": "C:\\Users\\nomvu\\OneDrive\\Desktop\\RooWorkflows\\dsh-plugins\\dsh-custom-agents\\architecture.html",
+        "artifact": {
+          "sha256": "d8e109622a588c7d60372820fd46353129631bc9525d7eae2823268d5fd15cab",
+          "bytes": 836306
+        },
+        "checks": [
+          {
+            "name": "single_svg",
+            "ok": true,
+            "details": [
+              "found 1 <svg> block(s)"
+            ]
+          },
+          {
+            "name": "finite_svg",
+            "ok": true,
+            "details": []
+          },
+          {
+            "name": "orthogonal_arrows",
+            "ok": true,
+            "details": []
+          },
+          {
+            "name": "label_route_clearance",
+            "ok": true,
+            "details": []
+          },
+          {
+            "name": "relationship_crossings",
+            "ok": true,
+            "details": []
+          },
+          {
+            "name": "relationship_corridors",
+            "ok": true,
+            "details": []
+          },
+          {
+            "name": "container_border_runs",
+            "ok": true,
+            "details": []
+          },
+          {
+            "name": "route_rhythm",
+            "ok": true,
+            "details": []
+          },
+          {
+            "name": "legend_clearance",
+            "ok": true,
+            "details": []
+          }
+        ],
+        "composition": {
+          "schemaVersion": 1,
+          "profile": "showcase",
+          "status": "pass",
+          "summary": {
+            "errors": 0,
+            "warnings": 0
+          },
+          "metrics": {
+            "properCrossings": 0,
+            "resolvedCrossovers": 0,
+            "ambiguousCorridors": 0,
+            "arrowheadCollisions": 0,
+            "containerBorderRuns": 0,
+            "labelRouteClearanceIssues": 0,
+            "labelCanvasOverflowIssues": 0,
+            "minLabelRouteClearance": 9,
+            "desktopReadabilityIssues": 0,
+            "viewportHeightIssues": 0,
+            "minProjectedNodeTextPx": 6.087006369426751,
+            "maxBends": 3,
+            "routesOverSuggestedBends": 5,
+            "maxStretch": 1.324,
+            "routesOverSuggestedStretch": 0,
+            "minSegmentPx": 24,
+            "minInteriorSegmentPx": 47,
+            "shortSegmentCount": 0,
+            "shortEndpointSegmentCount": 0,
+            "shortInteriorSegmentCount": 0,
+            "microSegmentCount": 0
+          },
+          "suggestedLimits": {
+            "bendsPerRelationship": 2,
+            "stretch": 1.35,
+            "segmentPx": 16,
+            "microSegmentPx": 8
+          },
+          "routeReview": {
+            "crossings": [],
+            "detours": [
+              {
+                "relationship": {
+                  "id": "user-interacts",
+                  "from": "user",
+                  "to": "client_ui",
+                  "label": "@ / Settings",
+                  "collectionIndex": 0,
+                  "artifactIndex": 1
+                },
+                "bends": 3,
+                "stretch": 1.31
+              },
+              {
+                "relationship": {
+                  "id": "ui-to-remote",
+                  "from": "client_ui",
+                  "to": "client_remote",
+                  "label": "call(method)",
+                  "collectionIndex": 1,
+                  "artifactIndex": 2
+                },
+                "bends": 3,
+                "stretch": 1.291
+              },
+              {
+                "relationship": {
+                  "id": "host-to-store",
+                  "from": "host_remote",
+                  "to": "host_store",
+                  "label": "store() invocation",
+                  "collectionIndex": 4,
+                  "artifactIndex": 5
+                },
+                "bends": 3,
+                "stretch": 1.308
+              },
+              {
+                "relationship": {
+                  "id": "store-to-disk",
+                  "from": "host_store",
+                  "to": "disk_settings",
+                  "label": "persistSettings",
+                  "collectionIndex": 6,
+                  "artifactIndex": 7
+                },
+                "bends": 3,
+                "stretch": 1.31
+              },
+              {
+                "relationship": {
+                  "id": "presets-to-fs",
+                  "from": "preset_engine",
+                  "to": "workspace_fs",
+                  "label": "write preset.yml",
+                  "collectionIndex": 9,
+                  "artifactIndex": 10
+                },
+                "bends": 3,
+                "stretch": 1.324
+              }
+            ]
+          },
+          "leadingSpace": {
+            "measured": true,
+            "emptyTopPx": 90,
+            "emptyTopRatio": 0.135,
+            "occupiedTop": 90,
+            "viewBoxTop": 0,
+            "canvasHeight": 668,
+            "typicalNodeHeight": 60,
+            "reviewSuggested": false
+          },
+          "desktopReadability": {
+            "budgetBasis": "recognized-declared-wide",
+            "readerContract": "declared-wide-v1",
+            "availableDiagramWidth": 1346,
+            "actualBudgetPx": 1346,
+            "actualReaderWidth": 1376,
+            "desiredReaderWidth": 1600,
+            "viewportCap": 1376,
+            "limit": "viewport-cap",
+            "requestedTargetPx": 7.5,
+            "requestedTargetMet": false,
+            "hardFloorPx": 6,
+            "hardFloorMet": true,
+            "minimumOwner": {
+              "kind": "node",
+              "id": "disk_settings"
+            },
+            "minimumSourceTextPx": 7.1,
+            "minimumProjectedTextPx": 6.087006369426751,
+            "semanticTextCount": 36
+          },
+          "issues": []
+        },
+        "provenance": "current",
+        "deliveryReceiptId": "43a10291-a8e4-4e31-aedb-2d4c344ea126"
+      }
+    },
+    "browser-check": {
+      "status": "fail",
+      "exitCode": 1,
+      "durationMs": 29628,
+      "command": [
+        "C:\\Program Files\\nodejs\\node.exe",
+        "C:\\Users\\nomvu\\.gemini\\antigravity\\skills\\archify\\bin\\archify.mjs",
+        "browser-check",
+        "C:\\Users\\nomvu\\OneDrive\\Desktop\\RooWorkflows\\dsh-plugins\\dsh-custom-agents\\architecture.html",
+        "--json",
+        "--require-provenance"
+      ],
+      "execution": "in-process",
+      "receipt": {
+        "schemaVersion": 1,
+        "ok": false,
+        "command": "browser-check",
+        "evidenceKind": "automated-browser",
+        "status": "fail",
+        "visualReview": "not-requested",
+        "provenance": "current",
+        "deliveryReceiptId": "43a10291-a8e4-4e31-aedb-2d4c344ea126",
+        "artifact": {
+          "path": "C:\\Users\\nomvu\\OneDrive\\Desktop\\RooWorkflows\\dsh-plugins\\dsh-custom-agents\\architecture.html",
+          "sha256": "d8e109622a588c7d60372820fd46353129631bc9525d7eae2823268d5fd15cab",
+          "bytes": 836306
+        },
+        "state": {
+          "detail": "read",
+          "motion": "still"
+        },
+        "chrome": {
+          "status": "available",
+          "executable": "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe"
+        },
+        "diagnostics": [
+          {
+            "code": "viewer/temp-cleanup-incomplete",
+            "severity": "error",
+            "message": "Browser cleanup could not safely finish; inspect the reported retained path.",
+            "subject": {
+              "artifact": "C:\\Users\\nomvu\\OneDrive\\Desktop\\RooWorkflows\\dsh-plugins\\dsh-custom-agents\\architecture.html"
+            },
+            "evidence": {
+              "reason": "Temporary directory cleanup failed; retained path \"C:\\Users\\nomvu\\AppData\\Local\\Temp\\archify-visual-check-profile-q0QcUu\": EPERM, Permission denied: \\\\?\\C:\\Users\\nomvu\\AppData\\Local\\Temp\\archify-visual-check-profile-q0QcUu '\\\\?\\C:\\Users\\nomvu\\AppData\\Local\\Temp\\archify-visual-check-profile-q0QcUu'",
+              "retainedDirectory": "C:\\Users\\nomvu\\AppData\\Local\\Temp\\archify-visual-check-profile-q0QcUu"
+            },
+            "supportedFixes": [
+              "resolve the reported process or filesystem failure; verify directory ownership before manual cleanup"
+            ]
+          }
+        ],
+        "containment": {
+          "status": "fail",
+          "policy": "fit-or-reader-declared-readable-vertical-scroll",
+          "viewports": []
+        },
+        "themeStates": {
+          "status": "fail",
+          "viewports": []
+        },
+        "readability": {
+          "status": "fail",
+          "minimumProjectedNodeTextPx": 6,
+          "viewports": []
+        },
+        "viewerChrome": {
+          "status": "fail",
+          "viewports": []
+        },
+        "captures": {
+          "status": "not-requested",
+          "screenshots": [],
+          "contactSheet": null
+        },
+        "sidecars": {
+          "receipt": "architecture.browser-check.json",
+          "files": []
+        },
+        "error": "Temporary directory cleanup failed; retained path \"C:\\Users\\nomvu\\AppData\\Local\\Temp\\archify-visual-check-profile-q0QcUu\": EPERM, Permission denied: \\\\?\\C:\\Users\\nomvu\\AppData\\Local\\Temp\\archify-visual-check-profile-q0QcUu '\\\\?\\C:\\Users\\nomvu\\AppData\\Local\\Temp\\archify-visual-check-profile-q0QcUu'"
+      }
+    }
+  },
+  "browserCheck": {
+    "requested": true,
+    "ran": false
+  },
+  "diagnostics": [
+    {
+      "code": "viewer/temp-cleanup-incomplete",
+      "severity": "error",
+      "message": "Browser cleanup could not safely finish; inspect the reported retained path.",
+      "subject": {
+        "artifact": "C:\\Users\\nomvu\\OneDrive\\Desktop\\RooWorkflows\\dsh-plugins\\dsh-custom-agents\\architecture.html"
+      },
+      "evidence": {
+        "reason": "Temporary directory cleanup failed; retained path \"C:\\Users\\nomvu\\AppData\\Local\\Temp\\archify-visual-check-profile-q0QcUu\": EPERM, Permission denied: \\\\?\\C:\\Users\\nomvu\\AppData\\Local\\Temp\\archify-visual-check-profile-q0QcUu '\\\\?\\C:\\Users\\nomvu\\AppData\\Local\\Temp\\archify-visual-check-profile-q0QcUu'",
+        "retainedDirectory": "C:\\Users\\nomvu\\AppData\\Local\\Temp\\archify-visual-check-profile-q0QcUu"
+      },
+      "supportedFixes": [
+        "resolve the reported process or filesystem failure; verify directory ownership before manual cleanup"
+      ]
+    }
+  ],
+  "evidence": {
+    "receipt": "C:\\Users\\nomvu\\OneDrive\\Desktop\\RooWorkflows\\dsh-plugins\\dsh-custom-agents\\architecture.finalize.json",
+    "summaryReceipt": "C:\\Users\\nomvu\\OneDrive\\Desktop\\RooWorkflows\\dsh-plugins\\dsh-custom-agents\\architecture.finalize-summary.json",
+    "browserCheckReceipt": "C:\\Users\\nomvu\\OneDrive\\Desktop\\RooWorkflows\\dsh-plugins\\dsh-custom-agents\\architecture.browser-check.json"
+  },
+  "visualReview": "not-requested",
+  "failedStage": "browser-check",
+  "finishedAt": "2026-10-26T23:38:36.842Z",
+  "durationMs": 53115,
+  "update": {
+    "status": "current",
+    "installedVersion": "3.2.0",
+    "availableVersion": "3.2.0",
+    "releaseNotes": null,
+    "checkedAt": "2026-10-26T21:57:19.899Z",
+    "source": "cache",
+    "noticeRequired": false,
+    "noticeText": null
+  }
+}

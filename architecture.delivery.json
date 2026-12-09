@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "receiptId": "43a10291-a8e4-4e31-aedb-2d4c344ea126",
+  "status": "current",
+  "command": "deliver",
+  "type": "architecture",
+  "input": "C:\\Users\\nomvu\\OneDrive\\Desktop\\RooWorkflows\\dsh-plugins\\dsh-custom-agents\\.archify\\architecture-dsh-custom-agents-20261025-230800\\candidate.json",
+  "output": "C:\\Users\\nomvu\\OneDrive\\Desktop\\RooWorkflows\\dsh-plugins\\dsh-custom-agents\\architecture.html",
+  "specification": {
+    "sha256": "e7a37a6f6e156da09325dbf763ed6742db2be5a9a828406e17a5b34493e58e9d",
+    "bytes": 4863
+  },
+  "artifact": {
+    "sha256": "d8e109622a588c7d60372820fd46353129631bc9525d7eae2823268d5fd15cab",
+    "bytes": 836306
+  }
+}

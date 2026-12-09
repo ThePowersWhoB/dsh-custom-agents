@@ -1,0 +1,8 @@
+# Read by `dsh plugin add` and merged into the target profile.
+# Row 1 is a standalone top-level line so the api-gateway can discover the
+# agentRoster Remote route from the root service table (agency-agents precedent).
+- insert:
+    - id: dsh-custom-agents-remote
+      name: dsh-custom-agents/remote
+    - id: dsh-custom-agents
+      name: dsh-custom-agents
