@@ -1,11 +1,20 @@
 # dsh-custom-agents
 
-A **DeepSeek Harness (DSH) Web plugin** that unifies your workspace's **agent roster** with DSH's native capabilities:
-1. **Agent Presets as Main Agents**: Run any specialist as your primary session agent via DSH's native top **Mode / Preset** dropdown (`Standard mode`).
-2. **Subagents via `@`-Mentions**: Spawn specialists dynamically as durable, chat-able subagents in the side panel by mentioning `@slug` or clicking agents in the drawer.
-3. **In-UI Preset Management**: One-click convert all `.dsh/agents` into presets, browse installed presets, and delete presets from both workspace and global locations directly in settings.
+A **DeepSeek Harness (DSH) Web plugin** that unifies your workspace's **agent roster** with DSH's native capabilities.
 
-> `dsh-custom-agents` reads the **`.dsh/agents/`** folder (agent files) and the **`.dsh/commands/`** folder (slash-command files) at your **session workspace root**, exposes them as a picker + tools + commands, and manages presets in `.dsh/.agent-presets` and `~/.dsh/.agent-presets`.
+## The Problem
+
+AI agents are scattered across files, skills, and commands with no unified way to discover, summon, or manage them. There's no roster of specialists, no `@`-mention delegation, and no in-UI preset management — making multi-agent collaboration fragile and hard to scale.
+
+## The Solution
+
+`dsh-custom-agents` reads `.dsh/agents/` and `.dsh/commands/` at your workspace root, exposes them as a picker + tools + commands, and manages presets across workspace and global locations:
+
+1. **Agent Presets as Main Agents** — Run any specialist as your primary session agent via DSH's native Mode / Preset dropdown.
+2. **Subagents via `@`-Mentions** — Spawn specialists as durable, chat-able subagents in the side panel.
+3. **In-UI Preset Management** — One-click convert `.dsh/agents` to presets, browse, and delete from settings.
+
+> `dsh-custom-agents` manages presets in `.dsh/.agent-presets` and `~/.dsh/.agent-presets`.
 
 ---
 
